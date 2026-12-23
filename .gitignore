@@ -1,0 +1,7 @@
+build/
+build-*/
+CMakeFiles/
+CMakeCache.txt
+CMakeUserPresets.json
+*.user
+*.exe
